@@ -6,7 +6,7 @@ import AbstractSource from '../abstract.js'
  */
 
 export default new class SukebeiSrc extends AbstractSource {
-  base = 'https://torrent-search-api-livid.vercel.app/api/sukebei/'
+  base = 'https://nyaaapi.onrender.com/sukebei'
 
   /**
    * @param {TorrentQuery} options
